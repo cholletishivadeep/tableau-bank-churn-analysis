@@ -17,7 +17,7 @@ A retail bank is losing customers and wants to know which segments churn most, w
 2. **Customer Segmentation:** churn by products held, activity status, credit score band, and balance vs. salary
 3. **Retention Insights:** adjustable balance threshold, high-value at-risk customers, call list and recommendations
 
-![Churn Overview](dashboard1.png)
+![Churn Overview](https://github.com/cholletishivadeep/tableau-bank-churn-analysis/blob/17dc3d03dfa786e2d6123f9d6fc0c2c4e4010917/dashboard1.png)
 ![Customer Segmentation](images/dashboard2.png)
 ![Retention Insights](images/dashboard3.png)
 
