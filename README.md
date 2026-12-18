@@ -18,7 +18,7 @@ A retail bank is losing customers and wants to know which segments churn most, w
 3. **Retention Insights:** adjustable balance threshold, high-value at-risk customers, call list and recommendations
 
 ![Churn Overview]("C:\Users\DELL\Pictures\Screenshots\dashboard1.png")
-![Customer Segmentation](images/dashboard2.png)
+![Customer Segmentation](dashboard2.png)
 ![Retention Insights](images/dashboard3.png)
 
 ## Key Findings
